@@ -1,0 +1,26 @@
+torch
+torchvision
+numpy
+pandas
+scikit-learn
+shap
+lime
+matplotlib
+seaborn
+tqdm
+joblib
+gdown
+networkx
+
+
+# 1)explain me hole the code line by line without missing any inportant concept or functions
+
+# 2)explain the data flow from start to end
+
+# 3)Explain by taking simple example by high level language
+
+# 4)explain all the terms meaning what is happening
+
+# 5)the purpose of doing the particular things 
+
+# take care no doubt remain in my mind about anything after reading you exaplantion so think properly and give me explanation
