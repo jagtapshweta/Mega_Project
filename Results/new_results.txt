@@ -1,0 +1,18 @@
+
+📑 CLASSIFICATION REPORT:
+              precision    recall  f1-score   support
+
+      Benign       0.90      0.72      0.80       216
+     Malware       0.99      1.00      1.00      8560
+
+    accuracy                           0.99      8776
+   macro avg       0.94      0.86      0.90      8776
+weighted avg       0.99      0.99      0.99      8776
+
+  Accuracy          : 0.9911
+  ROC AUC           : 0.9679
+  F1 Score          : 0.9955
+  Precision         : 0.9930
+  Recall            : 0.9979
+  Balanced Accuracy : 0.8601
+  MCC               : 0.8004
